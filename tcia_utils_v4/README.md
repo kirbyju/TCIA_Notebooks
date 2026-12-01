@@ -9,7 +9,7 @@ and an open-access NSCLC-Radiomics CT/DICOM SEG sample. Public versus controlled
 access and DICOM versus other formats are explained without requiring knowledge
 of the hosting infrastructure.
 
-The workshop installs tcia_utils 4.0.0a19 for Python 3.11+. Run the setup cell and
+The workshop installs tcia_utils 4.0.0a20 for Python 3.11+. Run the setup cell and
 restart the runtime if prompted. The existing query API 0.7.1 provides the needed
 metadata. This notebook update requires no server or artifact update.
 
